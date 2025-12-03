@@ -1,0 +1,1 @@
+get the {role} and {topic} from the user and explain the topic in simple way
